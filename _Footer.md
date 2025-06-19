@@ -1,1 +1,4 @@
-[includes/functions/secure.php.sample](https://trello.com/b/hdJaUCMV/social-network)
+## Development resource 
+
+
+**(https://trello.com/b/hdJaUCMV/social-network)....
